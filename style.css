@@ -1,0 +1,571 @@
+* {
+  margin: 0;
+  padding: 0;
+}
+
+.logo {
+  margin-top: 10px;
+  width: 200px;
+}
+
+nav {
+  height: 10vh;
+  background-color: #f7f4ec;
+}
+
+ul {
+  display: flex;
+  justify-content: space-around;
+  gap: 2px;
+}
+
+ul li {
+  list-style-type: none;
+  font-family: "Aktiv Grotesk Corp", serif, -apple-system, BlinkMacSystemFont,
+    "Segoe UI", Roboto, Oxygen-Sans, Ubuntu, Cantarell, "Helvetica Neue",
+    sans-serif;
+  font-weight: 700;
+  font-size: 16px;
+  line-height: 19px;
+  font-style: normal;
+  color: rgb(40, 40, 40);
+  margin-top: 25px;
+  margin-left: 2px;
+}
+
+.imge {
+  width: 100vw;
+}
+
+.button1 {
+  padding: 13px 110px 12px;
+  border-radius: 5px;
+  background-color: #262626;
+  position: relative;
+  bottom: 165px;
+  left: 285px;
+}
+
+button {
+  color: #fff !important;
+  font-family: "Aktiv Grotesk Corp", serif, -apple-system, BlinkMacSystemFont,
+    "Segoe UI", Roboto, Oxygen-Sans, Ubuntu, Cantarell, "Helvetica Neue",
+    sans-serif;
+  font-weight: 700;
+  font-size: 16px;
+  line-height: 16px;
+}
+
+.selection {
+  width: 100vw;
+  height: 0.1vh;
+  background-color: black;
+}
+
+.main {
+  height: 62vh;
+}
+
+.content {
+  background-color: #f7f4ec;
+  width: 99vw;
+  height: 340vh;
+}
+
+.text {
+  text-align: center;
+  color: black;
+  /* background-color: red; */
+}
+
+.shop1 {
+  font-family: "Libre Franklin", sans-serif, -apple-system, BlinkMacSystemFont,
+    "Segoe UI", Roboto, Oxygen-Sans, Ubuntu, Cantarell, "Helvetica Neue",
+    sans-serif;
+  font-weight: 900;
+  font-size: 26px;
+  line-height: normal;
+}
+
+.shop {
+  text-decoration: underline;
+  font-family: "Libre Franklin", sans-serif, -apple-system, BlinkMacSystemFont,
+    "Segoe UI", Roboto, Oxygen-Sans, Ubuntu, Cantarell, "Helvetica Neue",
+    sans-serif;
+  font-weight: 400;
+  font-size: 16px;
+}
+
+.icc {
+  background-color: red;
+}
+
+.tag {
+  border-radius: 25px;
+  background-color: aquamarine;
+  width: 3vw;
+}
+
+.nsec {
+  display: flex;
+  justify-content: space-evenly;
+}
+
+.nsec span {
+  margin-top: 11px;
+  display: flex;
+  align-items: center;
+  border-radius: 8px;
+}
+
+.img1 {
+  box-sizing: border-box;
+  padding: 20px;
+  background-color: #e0d9c471;
+  border-radius: 30px;
+  height: 10vh;
+  margin-top: 20px;
+}
+
+.imgr {
+  width: 6vw;
+}
+
+.imgt {
+  width: 6vw;
+}
+
+.smj {
+  position: relative;
+  top: 90px;
+  height: 60vh;
+  width: 20vw;
+  left: 20px;
+  background-color: #bcb6a54a;
+  border-radius: 10px;
+  border: 1px solid black;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.box {
+  position: relative;
+  bottom: 38px;
+}
+
+.tset {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+}
+
+.t1 {
+  font-family: "Libre Franklin", sans-serif, -apple-system, BlinkMacSystemFont,
+    "Segoe UI", Roboto, Oxygen-Sans, Ubuntu, Cantarell, "Helvetica Neue",
+    sans-serif;
+  font-weight: 900;
+  font-size: 24px;
+  line-height: 29px;
+}
+
+.t2 {
+  position: relative;
+  margin-top: 10px;
+  font-family: "Aktiv Grotesk Corp", serif, -apple-system, BlinkMacSystemFont,
+    "Segoe UI", Roboto, Oxygen-Sans, Ubuntu, Cantarell, "Helvetica Neue",
+    sans-serif;
+  font-weight: 700;
+  font-size: 16px;
+  line-height: 21px;
+}
+
+.pakage {
+  margin-top: 100px;
+  /* border: 2px solid blueviolet; */
+  width: 100vw;
+  height: 80vh;
+  display: flex;
+  justify-content: space-around;
+}
+
+.box1 {
+  padding-left: 40px;
+  width: 15vw;
+  height: 60vh;
+  background-color: antiquewhite;
+  border: 1px solid black;
+  border-radius: 5px;
+}
+
+.f1 {
+  font-family: "Libre Franklin", sans-serif, -apple-system, BlinkMacSystemFont,
+    "Segoe UI", Roboto, Oxygen-Sans, Ubuntu, Cantarell, "Helvetica Neue",
+    sans-serif;
+
+  font-size: 24;
+  font-weight: 900;
+  line: height 29px;
+}
+
+.f2 {
+  font-family: "Libre Franklin", sans-serif, -apple-system, BlinkMacSystemFont,
+    "Segoe UI", Roboto, Oxygen-Sans, Ubuntu, Cantarell, "Helvetica Neue",
+    sans-serif;
+
+  font-size: 24;
+  font-weight: 400;
+  line: height 29px;
+}
+
+.butt {
+  top: 64px;
+  position: relative;
+  right: 20px;
+  background-color: black;
+  color: white;
+  padding: 10px 29px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 5px;
+}
+
+.cen {
+  position: relative;
+  left: 70px;
+}
+
+.hh {
+  position: relative;
+  left: 40px;
+}
+
+.hhh {
+  position: relative;
+  right: 40px;
+}
+
+.butt2 {
+  position: relative;
+  top: 57px;
+}
+
+.butt3 {
+  position: relative;
+  top: 60px;
+}
+
+.butt4 {
+  position: relative;
+  top: 59px;
+}
+
+.butt5 {
+  position: relative;
+  top: 62px;
+}
+
+.imgk {
+  position: relative;
+
+  top: 20px;
+}
+
+.cla {
+  padding-top: 18px;
+}
+
+.sn {
+  padding-top: 54px;
+}
+
+.area {
+  position: relative;
+  bottom: 80px;
+  margin-left: 80px;
+  height: 50vh;
+  width: 90vw;
+  display: flex;
+  justify-content: center;
+  background-color: #ede9dd;
+  border: 1px solid black;
+  border-radius: 5px;
+}
+
+.bold1 {
+  font-family: "Libre Franklin", sans-serif, -apple-system, BlinkMacSystemFont,
+    "Segoe UI", Roboto, Oxygen-Sans, Ubuntu, Cantarell, "Helvetica Neue",
+    sans-serif;
+  font-weight: 900;
+  font-size: 38px;
+  color: rgb(18, 18, 18);
+  margin-top: 40px;
+}
+
+.bold2 {
+  font-family: "Libre Franklin", sans-serif, -apple-system, BlinkMacSystemFont,
+    "Segoe UI", Roboto, Oxygen-Sans, Ubuntu, Cantarell, "Helvetica Neue",
+    sans-serif;
+  font-weight: 400;
+  font-size: 14px;
+  color: rgb(18, 18, 18);
+}
+
+.lap {
+  margin-top: 60px;
+}
+
+.lavig {
+  /* border: 1px solid black; */
+  height: 20vh;
+  width: 85vw;
+  position: relative;
+  bottom: 294px;
+  left: 118px;
+  display: flex;
+  align-items: center;
+  justify-content: space-evenly;
+}
+
+.pl {
+  display: flex;
+  align-items: center;
+  justify-content: space-evenly;
+  font-family: "Aktiv Grotesk Corp", serif, -apple-system, BlinkMacSystemFont,
+    "Segoe UI", Roboto, Oxygen-Sans, Ubuntu, Cantarell, "Helvetica Neue",
+    sans-serif;
+  font-weight: 700;
+  font-size: 16px;
+  line-height: 19px;
+  color: rgb(40, 40, 40);
+  font-style: normal;
+}
+
+.itemss {
+  display: flex;
+  justify-content: space-evenly;
+  position: relative;
+  bottom: 190px;
+  /* border: 1px solid black; */
+  height: 100vh;
+  width: 97vw;
+}
+
+.boxo {
+  padding: 40px;
+  width: 40.7vh;
+  height: 69.2vh;
+}
+
+.imgb {
+  width: 380px;
+  position: relative;
+  bottom: 40px;
+  right: 40px;
+}
+
+.f10 {
+  font-family: "Libre Franklin", sans-serif, -apple-system, BlinkMacSystemFont,
+    "Segoe UI", Roboto, Oxygen-Sans, Ubuntu, Cantarell, "Helvetica Neue",
+    sans-serif;
+  font-weight: 900;
+  font-size: 24px;
+  text-align: center;
+  position: relative;
+  bottom: 39px;
+}
+
+.cc {
+  position: relative;
+  top: -24px;
+}
+
+.mainii {
+  /* border: 2px solid black; */
+  height: 10vh;
+  width: 96vw;
+  position: relative;
+  bottom: 190px;
+  text-align: center;
+  padding: 20px 20px;
+}
+
+.mh {
+  font-family: "Libre Franklin", sans-serif, -apple-system, BlinkMacSystemFont,
+    "Segoe UI", Roboto, Oxygen-Sans, Ubuntu, Cantarell, "Helvetica Neue",
+    sans-serif;
+  font-weight: 900;
+  font-size: 26px;
+}
+
+.daba {
+  width: 89vw;
+  height: 68vh;
+  border: 1px solid black;
+  background-color: #ede9dd;
+  border-radius: 10px;
+  position: relative;
+  bottom: 280px;
+  left: 70px;
+}
+
+.imgg {
+  width: 667px;
+  border-radius: 10px;
+}
+
+.textre {
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  justify-content: center;
+  width: 75vh;
+  height: 20vw;
+  /* border: 1px solid black; */
+  position: relative;
+  bottom: 400px;
+  left: 730px;
+  gap: 10px;
+  line-height: 1;
+}
+
+.down {
+  font-family: "Libre Franklin", sans-serif, -apple-system, BlinkMacSystemFont,
+    "Segoe UI", Roboto, Oxygen-Sans, Ubuntu, Cantarell, "Helvetica Neue",
+    sans-serif;
+  font-weight: 400;
+  font-size: 20px;
+  line-height: normal;
+  color: rgb(18, 18, 18);
+  line-height: 24px;
+}
+
+.betton {
+  padding: 13px 110px 12px;
+  border-radius: 5px;
+  background-color: #262626;
+  margin-top: 15px;
+}
+
+.sfm {
+  font-family: "Libre Franklin", sans-serif, -apple-system, BlinkMacSystemFont,
+    "Segoe UI", Roboto, Oxygen-Sans, Ubuntu, Cantarell, "Helvetica Neue",
+    sans-serif;
+  font-weight: 900;
+  font-size: 40px;
+  line-height: normal;
+  color: rgb(18, 18, 18);
+}
+.foot {
+  width: 99vw;
+  height: 70vh;
+  background-color: #d0deec;
+}
+.khana1 {
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+  position: relative;
+  top: 35px;
+  height: 10vh;
+  width: 100vh;
+  /* border: 1px solid red; */
+  position: relative;
+  left: 400px;
+}
+.khana1 input {
+  margin: 10px;
+  color: transparent;
+}
+.sing {
+  display: flex;
+  height: 10vh;
+  width: 100vh;
+  /* border: 1px solid red; */
+  position: relative;
+  left: 400px;
+  top: 50px;
+}
+#jname {
+  color: black;
+  padding: 24px 210px;
+  border: 4px solid black;
+  border-radius: 10px;
+}
+.beeton {
+  height: 70px;
+  padding: 19px 58px;
+  position: relative;
+  bottom: 12px;
+
+  border-radius: 10px;
+}
+.necha {
+  /* border: 1px solid red; */
+  height: 40vh;
+  position: relative;
+  bottom: 300px;
+  display: flex;
+  justify-content: space-around;
+}
+
+.boxy {
+  height: 30vh;
+  width: 20vw;
+  /* border: 2px solid azure; */
+}
+.telt {
+  display: flex;
+  flex-direction: column;
+}
+
+.hee {
+  font-family: "Aktiv Grotesk Corp", serif, -apple-system, BlinkMacSystemFont,
+    "Segoe UI", Roboto, Oxygen-Sans, Ubuntu, Cantarell, "Helvetica Neue",
+    sans-serif;
+
+  font-weight: 900;
+  font-size: 20px;
+  line-height: 40px;
+}
+.hee2 {
+  font-family: "Aktiv Grotesk Corp", serif, -apple-system, BlinkMacSystemFont,
+    "Segoe UI", Roboto, Oxygen-Sans, Ubuntu, Cantarell, "Helvetica Neue",
+    sans-serif;
+
+  font-weight: 200;
+  font-size: 20px;
+  line-height: 35px;
+}
+.boxy1 {
+  position: relative;
+  left: 290px;
+}
+.boxy2 {
+  position: relative;
+  left: 70px;
+}
+.boxy3 {
+  position: relative;
+  right: 160px;
+}
+.iconss {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 99vw;
+  /* border: 2px solid magenta; */
+  height: 10vh;
+  position: relative;
+  bottom: 410px;
+}
+.bnm {
+  position: relative;
+  top: 10px;
+  right: 30px;
+}
+footer {
+  height: 70vh;
+}
